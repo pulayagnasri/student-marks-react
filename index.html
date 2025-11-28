@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Marks Table</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Student Marks</h1>
+
+    <div class="controls">
+      <label>
+        Subject:
+        <select id="subjectFilter">
+          <option value="all">All</option>
+        </select>
+      </label>
+
+      <label>
+        Min score:
+        <input id="minScore" type="number" min="0" max="100" placeholder="0" />
+      </label>
+
+      <label>
+        Max score:
+        <input id="maxScore" type="number" min="0" max="100" placeholder="100" />
+      </label>
+
+      <button id="resetBtn">Reset Filters</button>
+    </div>
+
+    <div class="table-wrap">
+      <table id="marksTable">
+        <thead>
+          <tr>
+            <th data-key="id">ID <span class="sort-indicator"></span></th>
+            <th data-key="name">Name <span class="sort-indicator"></span></th>
+            <th data-key="subject">Subject <span class="sort-indicator"></span></th>
+            <th data-key="score">Score <span class="sort-indicator"></span></th>
+            <th data-key="year">Year <span class="sort-indicator"></span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- rows injected by JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
